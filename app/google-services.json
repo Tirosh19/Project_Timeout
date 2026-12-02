@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "908192576958",
+    "project_id": "project-timeout",
+    "storage_bucket": "project-timeout.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:908192576958:android:b14a690b3ced54ff9e35ef",
+        "android_client_info": {
+          "package_name": "com.example.project_timeout"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvCw5A6vbw2LywQdLiZiCDo7Z4frU7rX4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

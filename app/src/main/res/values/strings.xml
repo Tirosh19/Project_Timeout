@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="movies_title">סרטים</string>
+    <string name="app_name">TimeOut</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="movies_subtitle">המלצות לסרטים בקולנוע שמתאימות לך!</string>
+
+    <string name="filter_time_label">זמן פנוי היום</string>
+    <string name="filter_time_value">3 שעות</string>
+    <string name="filter_region_label">אזור</string>
+    <string name="filter_region_value">חיפה</string>
+    <string name="filter_age_label">גיל</string>
+    <string name="filter_age_value">17+</string>
+
+    <string name="movies_section_title">המלצות בשבילך</string>
+    <string name="movies_more_button">המלצות נוספות</string>
+
+    <string name="cd_back">חזרה</string>
+    <string name="cd_movie_poster">פוסטר הסרט</string>
+
+    <string name="sample_movie_title">דונה: חלק שני</string>
+    <string name="sample_movie_age">+13</string>
+    <string name="sample_movie_rating">8.5</string>
+    <string name="sample_movie_genres">מדע בדיוני | פעולה | הרפתקאות</string>
+    <string name="sample_movie_reason">מתאים מאוד אם אתה אוהב סיפורי מדע בדיוני אפיים ועולמות מרהיבים</string>
+
+    <string name="games_title">משחקים</string>
+    <string name="games_subtitle">המלצות למשחקים שמתאימים לך</string>
+    <string name="filter_platform_label">פלטפורמה</string>
+    <string name="filter_platform_value">כל הפלטפורמות</string>
+    <string name="games_section_title">המלצות בשבילך</string>
+    <string name="games_more_button">המלצות נוספות</string>
+
+    <string name="cd_game_cover">עטיפת המשחק</string>
+    <string name="cd_favorite">הוסף למועדפים</string>
+
+    <string name="sample_game_title">The Legend of Zelda: Tears of the Kingdom</string>
+    <string name="sample_game_age">+16</string>
+    <string name="sample_game_rating">9.3</string>
+    <string name="sample_game_genres">הרפתקאות | פעולה</string>
+    <string name="sample_game_description">חוויה עצומה ומרגשת בעולם פתוח מרהיב.</string>
+    <string name="sample_platform_name">Switch</string>
+</resources>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/newbackground"
+    android:orientation="vertical"
+    tools:context=".SignupActivity">
+
+    <EditText
+        android:id="@+id/etSignupGmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginBottom="20dp"
+        android:fontFamily="@font/doppiooneregular"
+        android:text="Enter your Gmail:"
+        android:textColor="#F0EEE6"
+        android:textSize="20sp"
+        android:textStyle="bold"  />
+
+    <EditText
+        android:id="@+id/etSignupPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginBottom="20dp"
+        android:fontFamily="@font/doppiooneregular"
+        android:text="Enter your Password:"
+        android:textColor="#F0EEE6"
+        android:textSize="20sp"
+        android:textStyle="bold"  />
+
+    <EditText
+        android:id="@+id/etSignupRePassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginBottom="20dp"
+        android:fontFamily="@font/doppiooneregular"
+        android:text="Re-Enter your Password:"
+        android:textColor="#F0EEE6"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginBottom="20dp"
+        android:fontFamily="@font/doppiooneregular"
+        android:text="Enter your Name"
+        android:textColor="#F0EEE6"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etAge"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginBottom="20dp"
+        android:fontFamily="@font/doppiooneregular"
+        android:text="Enter your Age:"
+        android:textColor="#F0EEE6"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/Signupbtn2"
+        android:layout_width="160dp"
+        android:layout_height="70dp"
+        app:cornerRadius="8dp"
+        android:textStyle="bold"
+        android:backgroundTint="#6B0BB115"
+        android:textSize="24dp"
+        android:text="Sign Up"
+        android:layout_gravity="center"/>
+
+
+
+    <TextView
+        android:id="@+id/EnterLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:text="Already Have an account? Login!" />
+</LinearLayout>

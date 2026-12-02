@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen"
+    android:layoutDirection="rtl"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/screen_padding_horizontal"
+    android:paddingTop="@dimen/screen_padding_top"
+    android:paddingEnd="@dimen/screen_padding_horizontal"
+    android:paddingBottom="@dimen/screen_padding_bottom">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/ivBackGames"
+            android:layout_width="@dimen/back_button_size"
+            android:layout_height="@dimen/back_button_size"
+            android:layout_gravity="top|end"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_back"
+            android:padding="@dimen/back_button_padding"
+            android:scaleX="-1"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/accent_green" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvScreenTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/games_title"
+                    android:textColor="@color/accent_green"
+                    android:textSize="@dimen/header_title_size"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/ivHeaderIcon"
+                    android:layout_width="@dimen/header_icon_size"
+                    android:layout_height="@dimen/header_icon_size"
+                    android:layout_marginStart="@dimen/space_medium"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_sports_esports"
+                    app:tint="@color/accent_green" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvScreenSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_small"
+                android:gravity="center"
+                android:text="@string/games_subtitle"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/header_subtitle_size" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_large"
+        android:orientation="horizontal">
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardFilterTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/filter_gap"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardBackgroundColor="@color/filter_bg"
+            app:cardCornerRadius="@dimen/filter_corner_radius"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/stroke_green"
+            app:strokeWidth="@dimen/card_stroke_width">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/filter_min_height"
+                android:orientation="horizontal"
+                android:padding="@dimen/filter_inner_padding">
+
+                <ImageView
+                    android:id="@+id/ivFilterTimeIcon"
+                    android:layout_width="@dimen/filter_icon_size"
+                    android:layout_height="@dimen/filter_icon_size"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_schedule"
+                    app:tint="@color/accent_green" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_small"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvFilterTimeLabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:text="@string/filter_time_label"
+                        android:textColor="@color/text_secondary"
+                        app:autoSizeMaxTextSize="@dimen/filter_label_max_size"
+                        app:autoSizeMinTextSize="@dimen/filter_label_min_size"
+                        app:autoSizeStepGranularity="0.5sp"
+                        app:autoSizeTextType="uniform" />
+
+                    <TextView
+                        android:id="@+id/tvFilterTimeValue"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:text="@string/filter_time_value"
+                        android:textColor="@color/text_primary"
+                        android:textStyle="bold"
+                        app:autoSizeMaxTextSize="@dimen/filter_value_size"
+                        app:autoSizeMinTextSize="@dimen/filter_value_min_size"
+                        app:autoSizeStepGranularity="0.5sp"
+                        app:autoSizeTextType="uniform" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/ivFilterTimeArrow"
+                    android:layout_width="@dimen/filter_chevron_size"
+                    android:layout_height="@dimen/filter_chevron_size"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_keyboard_arrow_down"
+                    app:tint="@color/text_primary" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardFilterPlatform"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/filter_gap"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardBackgroundColor="@color/filter_bg"
+            app:cardCornerRadius="@dimen/filter_corner_radius"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/stroke_green"
+            app:strokeWidth="@dimen/card_stroke_width">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/filter_min_height"
+                android:orientation="horizontal"
+                android:padding="@dimen/filter_inner_padding">
+
+                <ImageView
+                    android:id="@+id/ivFilterPlatformIcon"
+                    android:layout_width="@dimen/filter_icon_size"
+                    android:layout_height="@dimen/filter_icon_size"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_sports_esports"
+                    app:tint="@color/accent_green" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_small"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvFilterPlatformLabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:text="@string/filter_platform_label"
+                        android:textColor="@color/text_secondary"
+                        app:autoSizeMaxTextSize="@dimen/filter_label_max_size"
+                        app:autoSizeMinTextSize="@dimen/filter_label_min_size"
+                        app:autoSizeStepGranularity="0.5sp"
+                        app:autoSizeTextType="uniform" />
+
+                    <TextView
+                        android:id="@+id/tvFilterPlatformValue"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:text="@string/filter_platform_value"
+                        android:textColor="@color/text_primary"
+                        android:textStyle="bold"
+                        app:autoSizeMaxTextSize="@dimen/filter_value_size"
+                        app:autoSizeMinTextSize="@dimen/filter_value_min_size"
+                        app:autoSizeStepGranularity="0.5sp"
+                        app:autoSizeTextType="uniform" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/ivFilterPlatformArrow"
+                    android:layout_width="@dimen/filter_chevron_size"
+                    android:layout_height="@dimen/filter_chevron_size"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_keyboard_arrow_down"
+                    app:tint="@color/text_primary" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardFilterAge"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/filter_gap"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardBackgroundColor="@color/filter_bg"
+            app:cardCornerRadius="@dimen/filter_corner_radius"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/stroke_green"
+            app:strokeWidth="@dimen/card_stroke_width">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/filter_min_height"
+                android:orientation="horizontal"
+                android:padding="@dimen/filter_inner_padding">
+
+                <ImageView
+                    android:id="@+id/ivFilterAgeIcon"
+                    android:layout_width="@dimen/filter_icon_size"
+                    android:layout_height="@dimen/filter_icon_size"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_person"
+                    app:tint="@color/accent_green" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_small"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvFilterAgeLabel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:text="@string/filter_age_label"
+                        android:textColor="@color/text_secondary"
+                        app:autoSizeMaxTextSize="@dimen/filter_label_max_size"
+                        app:autoSizeMinTextSize="@dimen/filter_label_min_size"
+                        app:autoSizeStepGranularity="0.5sp"
+                        app:autoSizeTextType="uniform" />
+
+                    <TextView
+                        android:id="@+id/tvFilterAgeValue"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:maxLines="1"
+                        android:text="@string/filter_age_value"
+                        android:textColor="@color/text_primary"
+                        android:textStyle="bold"
+                        app:autoSizeMaxTextSize="@dimen/filter_value_size"
+                        app:autoSizeMinTextSize="@dimen/filter_value_min_size"
+                        app:autoSizeStepGranularity="0.5sp"
+                        app:autoSizeTextType="uniform" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/ivFilterAgeArrow"
+                    android:layout_width="@dimen/filter_chevron_size"
+                    android:layout_height="@dimen/filter_chevron_size"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_keyboard_arrow_down"
+                    app:tint="@color/text_primary" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_large"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/ivSectionIcon"
+            android:layout_width="@dimen/section_icon_size"
+            android:layout_height="@dimen/section_icon_size"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_auto_awesome"
+            app:tint="@color/accent_green" />
+
+        <TextView
+            android:id="@+id/tvSectionTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_small"
+            android:text="@string/games_section_title"
+            android:textColor="@color/accent_green"
+            android:textSize="@dimen/section_title_size"
+            android:textStyle="bold" />
+
+        <View
+            android:id="@+id/viewSectionDivider"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/section_divider_height"
+            android:layout_marginStart="@dimen/space_medium"
+            android:layout_weight="1"
+            android:background="@color/section_divider" />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvGames"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/game_grid_edge_offset"
+        android:layout_marginTop="@dimen/space_medium"
+        android:layout_marginEnd="@dimen/game_grid_edge_offset"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+        app:spanCount="3"
+        tools:itemCount="6"
+        tools:listitem="@layout/item_game" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnMoreGames"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:layout_marginTop="@dimen/space_medium"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="@string/games_more_button"
+        android:textAllCaps="false"
+        android:textColor="@color/accent_green"
+        android:textSize="@dimen/button_text_size"
+        android:textStyle="bold"
+        app:backgroundTint="@color/button_bg"
+        app:cornerRadius="@dimen/button_corner_radius"
+        app:icon="@drawable/ic_refresh"
+        app:iconGravity="textStart"
+        app:iconPadding="@dimen/button_icon_padding"
+        app:iconTint="@color/accent_green"
+        app:strokeColor="@color/stroke_green"
+        app:strokeWidth="@dimen/card_stroke_width" />
+</LinearLayout>

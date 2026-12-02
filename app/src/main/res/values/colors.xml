@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="bg_gradient_start">#03100A</color>
+    <color name="bg_gradient_center">#0A2414</color>
+    <color name="bg_gradient_end">#04140C</color>
+
+    <color name="accent_green">#58E27A</color>
+    <color name="stroke_green">#2E9E52</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B8CBBE</color>
+
+    <color name="card_bg">#CC0A1A10</color>
+    <color name="filter_bg">#990A1C12</color>
+    <color name="button_bg">#8010281A</color>
+
+    <color name="star_yellow">#FFC107</color>
+
+    <color name="badge_bg">#CC0B0F0D</color>
+    <color name="badge_stroke">#66FFFFFF</color>
+
+    <color name="reason_bg">#330F2A18</color>
+    <color name="reason_stroke">#4D58E27A</color>
+
+    <color name="poster_placeholder_start">#1B3326</color>
+    <color name="poster_placeholder_end">#0D1A12</color>
+
+    <color name="game_card_bg">#CC081A0F</color>
+    <color name="game_badge_bg">#E6061009</color>
+    <color name="game_description_bg">#B3071109</color>
+    <color name="section_divider">#8058E27A</color>
+    <color name="favorite_off">#FFFFFF</color>
+    <color name="favorite_on">#FF4D6D</color>
+</resources>

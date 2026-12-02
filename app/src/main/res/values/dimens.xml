@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding_horizontal">16dp</dimen>
+    <dimen name="screen_padding_top">12dp</dimen>
+    <dimen name="screen_padding_bottom">80dp</dimen>
+
+    <dimen name="back_button_size">40dp</dimen>
+    <dimen name="back_button_padding">8dp</dimen>
+    <dimen name="header_icon_size">40dp</dimen>
+    <dimen name="header_title_size">28sp</dimen>
+    <dimen name="header_subtitle_size">13sp</dimen>
+
+    <dimen name="filter_gap">3dp</dimen>
+    <dimen name="filter_corner_radius">14dp</dimen>
+    <dimen name="filter_min_height">52dp</dimen>
+    <dimen name="filter_inner_padding">8dp</dimen>
+    <dimen name="filter_icon_size">18dp</dimen>
+    <dimen name="filter_chevron_size">16dp</dimen>
+    <dimen name="filter_label_max_size">10sp</dimen>
+    <dimen name="filter_label_min_size">7sp</dimen>
+    <dimen name="filter_value_size">13sp</dimen>
+    <dimen name="filter_value_min_size">9sp</dimen>
+
+    <dimen name="section_icon_size">20dp</dimen>
+    <dimen name="section_title_size">14sp</dimen>
+    <dimen name="section_divider_height">1dp</dimen>
+
+    <dimen name="movie_grid_edge_offset">-4dp</dimen>
+    <dimen name="movie_card_margin">4dp</dimen>
+    <dimen name="movie_card_padding">4dp</dimen>
+    <dimen name="card_corner_radius">14dp</dimen>
+    <dimen name="card_stroke_width">1dp</dimen>
+    <dimen name="movie_poster_height">150dp</dimen>
+    <dimen name="poster_corner_radius">10dp</dimen>
+    <dimen name="badge_margin">6dp</dimen>
+    <dimen name="badge_padding_horizontal">5dp</dimen>
+    <dimen name="badge_padding_vertical">1dp</dimen>
+    <dimen name="badge_text_size">9sp</dimen>
+    <dimen name="movie_title_size">12sp</dimen>
+    <dimen name="movie_rating_size">12sp</dimen>
+    <dimen name="movie_star_size">12dp</dimen>
+    <dimen name="movie_genres_size">9sp</dimen>
+    <dimen name="reason_padding">5dp</dimen>
+    <dimen name="reason_icon_size">14dp</dimen>
+    <dimen name="reason_text_size">9sp</dimen>
+
+    <dimen name="game_grid_edge_offset">-4dp</dimen>
+    <dimen name="game_card_margin">4dp</dimen>
+    <dimen name="game_card_padding">4dp</dimen>
+    <dimen name="game_cover_height">100dp</dimen>
+    <dimen name="game_title_size">11sp</dimen>
+    <dimen name="game_rating_size">11sp</dimen>
+    <dimen name="game_star_size">12dp</dimen>
+    <dimen name="game_genres_size">9sp</dimen>
+    <dimen name="game_platforms_min_height">16dp</dimen>
+    <dimen name="platform_icon_size">11dp</dimen>
+    <dimen name="platform_text_size">8sp</dimen>
+    <dimen name="platform_gap">4dp</dimen>
+    <dimen name="game_description_padding">4dp</dimen>
+    <dimen name="game_description_text_size">8sp</dimen>
+    <dimen name="favorite_icon_size">16dp</dimen>
+
+    <dimen name="space_small">4dp</dimen>
+    <dimen name="space_medium">8dp</dimen>
+    <dimen name="space_large">16dp</dimen>
+
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="button_corner_radius">14dp</dimen>
+    <dimen name="button_text_size">14sp</dimen>
+    <dimen name="button_icon_padding">8dp</dimen>
+</resources>

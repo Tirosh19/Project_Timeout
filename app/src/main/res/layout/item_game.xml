@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardGame"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/game_card_margin"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardBackgroundColor="@color/game_card_bg"
+    app:cardCornerRadius="@dimen/card_corner_radius"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/stroke_green"
+    app:strokeWidth="@dimen/card_stroke_width">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/game_card_padding">
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardGameCover"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/game_cover_height"
+            app:cardBackgroundColor="@color/poster_placeholder_start"
+            app:cardCornerRadius="@dimen/poster_corner_radius"
+            app:cardElevation="0dp"
+            app:strokeWidth="0dp">
+
+            <ImageView
+                android:id="@+id/ivGamePoster"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/cd_game_cover"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img_poster_placeholder" />
+
+            <TextView
+                android:id="@+id/tvAgeBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|end"
+                android:layout_margin="@dimen/badge_margin"
+                android:background="@drawable/bg_game_age_badge"
+                android:paddingStart="@dimen/badge_padding_horizontal"
+                android:paddingTop="@dimen/badge_padding_vertical"
+                android:paddingEnd="@dimen/badge_padding_horizontal"
+                android:paddingBottom="@dimen/badge_padding_vertical"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/badge_text_size"
+                android:textStyle="bold"
+                tools:text="@string/sample_game_age" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/tvGameTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_medium"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="2"
+            android:minLines="2"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/game_title_size"
+            android:textStyle="bold"
+            tools:text="@string/sample_game_title" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_small"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvGameRating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/game_rating_size"
+                tools:text="@string/sample_game_rating" />
+
+            <ImageView
+                android:id="@+id/ivRatingStar"
+                android:layout_width="@dimen/game_star_size"
+                android:layout_height="@dimen/game_star_size"
+                android:layout_marginStart="@dimen/space_small"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_star"
+                app:tint="@color/accent_green" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvGameGenres"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_small"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="1"
+            android:textColor="@color/accent_green"
+            android:textSize="@dimen/game_genres_size"
+            tools:text="@string/sample_game_genres" />
+
+        <LinearLayout
+            android:id="@+id/llPlatforms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_medium"
+            android:gravity="center"
+            android:minHeight="@dimen/game_platforms_min_height"
+            android:orientation="horizontal" />
+
+        <LinearLayout
+            android:id="@+id/llGameDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_medium"
+            android:background="@drawable/bg_game_description"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/game_description_padding">
+
+            <ImageView
+                android:id="@+id/ivFavorite"
+                android:layout_width="@dimen/favorite_icon_size"
+                android:layout_height="@dimen/favorite_icon_size"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/cd_favorite"
+                android:src="@drawable/ic_favorite_border"
+                app:tint="@color/favorite_off" />
+
+            <TextView
+                android:id="@+id/tvGameDescription"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_small"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:gravity="center_vertical|start"
+                android:maxLines="2"
+                android:minLines="2"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/game_description_text_size"
+                tools:text="@string/sample_game_description" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
